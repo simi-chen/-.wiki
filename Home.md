@@ -87,6 +87,7 @@ example.com改成你已解析IP的域名
 
 ## 5. 安装trojan工具
 接着输入命令
+
 `curl -O https://raw.githubusercontent.com/pitech007/trojan/76dbf66c1e7aed225cffa0916ff464fe218c3e17/trojan_mult.sh && chmod +x trojan_mult.sh && ./trojan_mult.sh`
 
 
