@@ -55,6 +55,7 @@
    安装Curl命令
   
    `yum update -y && yum install curl -y`
+
   `curl https://get.acme.sh | sh`
 
 `alias acme.sh=~/.acme.sh/acme.sh`
