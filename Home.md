@@ -85,6 +85,20 @@ example.com改成你已解析IP的域名
 
 `systemctl start firewalld`
 
+
+测试一下服务器的网速，可以不用
+
+`wget https://raw.githubusercontent.com/sivel/speedtest-cli/master/speedtest.py`
+
+`chmod +rx speedtest.py`
+
+`sudo mv speedtest.py /usr/local/bin/speedtest-cli`
+
+`sudo chown root:root /usr/local/bin/speedtest-cli`
+
+`speedtest-cli`
+
+
 ## 5. 安装trojan工具
 接着输入命令
 
@@ -98,6 +112,7 @@ example.com改成你已解析IP的域名
 ![image](https://user-images.githubusercontent.com/72775791/160229017-5c30b541-d69b-4042-8639-d5ef3fcb5368.png)
 
 在下载的时候可以接着输入命令
+
 `cd /usr/src && wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh`
 
 然后输入数字4，用于加速。
